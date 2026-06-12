@@ -1,7 +1,0 @@
-document.getElementById("year").textContent = new Date().getFullYear();
-
-const liveLink = document.getElementById("live-link");
-if (liveLink) {
-  const base = window.location.pathname.replace(/\/index\.html$/, "").replace(/\/$/, "");
-  liveLink.href = base ? `${window.location.origin}${base}/` : window.location.origin + "/";
-}
